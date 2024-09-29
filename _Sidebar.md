@@ -1,3 +1,0 @@
-- [Home](https://github.com/9thCore/KubeJS_Schemas/wiki)
-- [Installing](https://github.com/9thCore/KubeJS_Schemas/wiki/Installing)
-  - Lychee

@@ -1,7 +1,7 @@
 Default lander page for information regarding installing custom scripts.
 
 # Schema
-Information on how to install schemas
+Information on how to install recipe schemas.
 
 ## Base
 

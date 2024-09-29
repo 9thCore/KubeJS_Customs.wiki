@@ -1,4 +1,4 @@
-Default lander page for information regarding installing custom scripts.
+Page containing information regarding installing custom scripts.
 
 # Schema
 Information on how to install recipe schemas.
